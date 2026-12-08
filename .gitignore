@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+*.tsbuildinfo
+
+# Environment variables
+.env*
+!.env.example
+
+# Private database
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Authentication backups
+*.pre-auth.bak
+*.bak
+
+# Update files
+.scopetwin-update-backup/
+ScopeTwin_Update/
+*.zip
+
+# Deployment
+.vercel/
+
+# Logs
+*.log
+
+# Testing
+coverage/
+playwright-report/
+test-results/.playwright-mcp/
+.tsupgrader/
+ScopeTwin_Auth_Addon/

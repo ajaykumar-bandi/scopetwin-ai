@@ -1,0 +1,418 @@
+.decision-canvas-panel {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+}
+
+.dependency-summary,
+.decision-flow-toolbar,
+.decision-flow-legend,
+.decision-flow-details,
+.decision-traversals {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.dependency-summary > * {
+  padding: 7px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.dependency-summary strong {
+  color: var(--text);
+}
+
+.graph-warning,
+.decision-flow-error {
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, var(--amber) 43%, var(--line));
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--amber) 5%, var(--surface2));
+  color: var(--amber);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.decision-flow-error {
+  border-color: color-mix(in srgb, var(--red) 43%, var(--line));
+  color: var(--red);
+}
+
+.decision-flow-toolbar {
+  justify-content: space-between;
+}
+
+.decision-flow-legend {
+  gap: 12px;
+}
+
+.decision-flow-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.decision-flow-legend-item i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--mint);
+}
+
+.decision-flow-legend-item.status-unclear i {
+  background: var(--amber);
+}
+
+.decision-flow-legend-item.status-missing i {
+  background: var(--red);
+}
+
+.decision-flow-legend-item.status-hypothetical i {
+  background: var(--accent);
+}
+
+.decision-flow-viewport {
+  position: relative;
+  width: 100%;
+  height: min(58vh, 590px);
+  min-height: 370px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background:
+    radial-gradient(ellipse at 50% 25%, color-mix(in srgb, var(--accent) 5%, transparent), transparent 55%),
+    var(--bg);
+  color: var(--text);
+  --xy-background-color: var(--bg);
+  --xy-edge-stroke: #5b7782;
+  --xy-edge-stroke-selected: var(--mint);
+  --xy-node-color: var(--text);
+  --xy-node-border: var(--line);
+  --xy-node-background-color: var(--panel);
+  --xy-controls-button-background-color: var(--panel);
+  --xy-controls-button-color: var(--text);
+  --xy-controls-button-border-color: var(--line);
+  --xy-minimap-background-color: var(--panel);
+  --xy-minimap-mask-background-color: #07141cbb;
+  --xy-minimap-node-background-color: #355664;
+  --xy-minimap-node-stroke-color: var(--line);
+  --xy-selection-background-color: color-mix(in srgb, var(--accent) 15%, transparent);
+  --xy-attribution-background-color: var(--panel);
+}
+
+.decision-flow-viewport:fullscreen,
+.decision-flow-viewport.is-fullscreen {
+  height: 100dvh;
+  min-height: 100dvh;
+  border: 0;
+  border-radius: 0;
+}
+
+.decision-flow-viewport .react-flow__background pattern circle {
+  fill: color-mix(in srgb, var(--line) 75%, transparent);
+}
+
+.decision-flow-viewport .react-flow__controls {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  box-shadow: var(--shadow);
+}
+
+.decision-flow-viewport .react-flow__controls-button {
+  border-bottom-color: var(--line);
+}
+
+.decision-flow-viewport .react-flow__controls-button:hover {
+  background: var(--surface2);
+}
+
+.decision-flow-viewport .react-flow__controls-button svg {
+  fill: currentColor;
+}
+
+.decision-flow-viewport .react-flow__minimap {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  box-shadow: var(--shadow);
+}
+
+.decision-flow-viewport .react-flow__attribution {
+  font-size: 8px;
+}
+
+.decision-flow-viewport .react-flow__edge-text {
+  font-size: 9px;
+}
+
+.phase-ten-flow-node {
+  position: relative;
+  display: grid;
+  width: 204px;
+  min-height: 94px;
+  gap: 7px;
+  padding: 12px;
+  border: 1px solid #53e5bc7d;
+  border-left: 3px solid #53e5bc;
+  border-radius: 11px;
+  background: var(--panel);
+  box-shadow: 0 8px 26px #0003;
+  color: var(--text);
+  transition: opacity .16s ease, box-shadow .16s ease, border-color .16s ease;
+}
+
+.phase-ten-flow-node.status-unclear,
+.phase-ten-flow-node.status-needs-review {
+  border-color: #ffc47b99;
+  border-left-color: #ffc47b;
+}
+
+.phase-ten-flow-node.status-missing {
+  border-color: #ff899499;
+  border-left-color: #ff8994;
+}
+
+.phase-ten-flow-node.status-hypothetical {
+  border-color: #73c9ff99;
+  border-left-color: #73c9ff;
+}
+
+.phase-ten-flow-node.status-resolved {
+  border-color: #53e5bc99;
+  border-left-color: #53e5bc;
+}
+
+.phase-ten-flow-node.is-selected {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 21%, transparent), 0 10px 28px #0004;
+}
+
+.phase-ten-flow-node.is-affected {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--mint) 20%, transparent);
+}
+
+.phase-ten-flow-node.is-dimmed {
+  opacity: .48;
+}
+
+.phase-ten-flow-node:focus-visible {
+  outline: 2px solid var(--focus, var(--accent));
+  outline-offset: 3px;
+}
+
+.phase-ten-flow-node strong {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--text);
+  font-size: 11px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.phase-ten-flow-node small,
+.phase-ten-flow-kind {
+  color: var(--muted);
+  font-size: 8px;
+  line-height: 1.35;
+}
+
+.phase-ten-flow-kind {
+  color: var(--accent);
+  font-weight: 750;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.phase-ten-flow-node.status-unclear .phase-ten-flow-kind,
+.phase-ten-flow-node.status-needs-review .phase-ten-flow-kind,
+.phase-ten-flow-node.status-missing .phase-ten-flow-kind {
+  color: var(--amber);
+}
+
+.phase-ten-flow-node.status-hypothetical .phase-ten-flow-kind {
+  color: var(--accent);
+}
+
+.phase-ten-flow-node .react-flow__handle {
+  width: 8px;
+  height: 8px;
+  border: 1px solid var(--panel);
+  background: var(--accent);
+}
+
+.decision-flow-empty {
+  display: grid;
+  min-height: 100%;
+  align-content: center;
+  justify-items: center;
+  gap: 8px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.decision-flow-empty h3,
+.decision-flow-empty p {
+  margin: 0;
+}
+
+.decision-flow-empty h3 {
+  color: var(--text);
+}
+
+.decision-flow-empty p {
+  max-width: 430px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.decision-flow-details {
+  align-items: stretch;
+}
+
+.dependency-inspector,
+.dependency-order {
+  min-width: 0;
+  flex: 1 1 300px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--surface2);
+}
+
+.dependency-inspector h3,
+.dependency-order h3 {
+  margin: 4px 0 8px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.dependency-inspector h4 {
+  margin: 14px 0 7px;
+  color: var(--text);
+  font-size: 11px;
+}
+
+.dependency-inspector p,
+.dependency-order p {
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.dependency-inspector ul,
+.dependency-order ol {
+  display: grid;
+  gap: 6px;
+  margin: 7px 0;
+  padding-left: 18px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.dependency-inspector li span {
+  color: var(--accent);
+}
+
+.decision-flow-evidence {
+  display: grid;
+  gap: 5px;
+  margin: 10px 0;
+  padding: 9px 11px;
+  border-left: 2px solid var(--mint);
+  background: color-mix(in srgb, var(--mint) 5%, var(--panel));
+  color: var(--text);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.decision-flow-evidence span {
+  color: var(--mint);
+  font-size: 8px;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+
+.decision-traversals {
+  align-items: stretch;
+  margin-top: 12px;
+}
+
+.decision-traversals > div {
+  min-width: 0;
+  flex: 1 1 150px;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.decision-traversals strong {
+  color: var(--accent);
+  font-size: 9px;
+}
+
+.decision-traversals p {
+  margin-bottom: 0;
+  overflow-wrap: anywhere;
+  font-size: 9px;
+}
+
+.rejected-dependencies {
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.rejected-dependencies summary {
+  cursor: pointer;
+  color: var(--accent);
+}
+
+.rejected-dependencies ul {
+  display: grid;
+  gap: 6px;
+  padding-left: 18px;
+}
+
+@media (max-width: 680px) {
+  .decision-canvas-panel {
+    gap: 10px;
+    padding: 13px;
+  }
+
+  .dependency-summary {
+    gap: 5px;
+  }
+
+  .dependency-summary > * {
+    padding: 6px 7px;
+    font-size: 9px;
+  }
+
+  .decision-flow-viewport {
+    height: 54vh;
+    min-height: 340px;
+  }
+
+  .decision-flow-viewport .react-flow__minimap {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .phase-ten-flow-node {
+    transition: none;
+  }
+}

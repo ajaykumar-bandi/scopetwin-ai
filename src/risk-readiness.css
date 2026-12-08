@@ -1,0 +1,546 @@
+.risk-radar-layout {
+  display: grid;
+  gap: 18px;
+}
+
+.risk-heatmap-panel,
+.readiness-simulator {
+  display: grid;
+  gap: 14px;
+}
+
+.risk-distribution {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.risk-distribution-item {
+  display: grid;
+  gap: 5px;
+  padding: 11px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface2);
+}
+
+.risk-distribution-item span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.risk-distribution-item strong {
+  color: var(--text);
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+}
+
+.risk-distribution-item.risk-critical {
+  border-bottom: 2px solid var(--red);
+}
+
+.risk-distribution-item.risk-high {
+  border-bottom: 2px solid var(--amber);
+}
+
+.risk-distribution-item.risk-medium {
+  border-bottom: 2px solid var(--accent);
+}
+
+.risk-distribution-item.risk-low {
+  border-bottom: 2px solid var(--mint);
+}
+
+.risk-heatmap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr));
+  gap: 8px;
+}
+
+.risk-heatmap-cell {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+  padding: 11px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface2);
+  overflow-wrap: anywhere;
+}
+
+.risk-heatmap-cell span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.risk-heatmap-cell strong {
+  color: var(--text);
+  font-size: 11px;
+}
+
+.risk-heatmap-cell.risk-critical {
+  border-left-color: var(--red);
+}
+
+.risk-heatmap-cell.risk-high {
+  border-left-color: var(--amber);
+}
+
+.risk-heatmap-cell.risk-medium {
+  border-left-color: var(--accent);
+}
+
+.risk-heatmap-cell.risk-low,
+.risk-heatmap-cell.risk-none {
+  border-left-color: var(--mint);
+}
+
+.risk-heatmap-cell.risk-critical strong {
+  color: var(--red);
+}
+
+.risk-heatmap-cell.risk-high strong {
+  color: var(--amber);
+}
+
+.risk-heatmap-cell.risk-medium strong {
+  color: var(--accent);
+}
+
+.risk-heatmap-cell.risk-low strong,
+.risk-heatmap-cell.risk-none strong {
+  color: var(--mint);
+}
+
+.readiness-simulation-scores {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--surface2);
+}
+
+.readiness-simulation-scores > div {
+  display: grid;
+  gap: 4px;
+}
+
+.readiness-simulation-scores > div > span,
+.readiness-simulation-scores > span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.readiness-simulation-scores strong {
+  color: var(--text);
+  font-size: 24px;
+  font-variant-numeric: tabular-nums;
+}
+
+.readiness-simulation-scores .simulated-score strong {
+  color: var(--accent);
+}
+
+.readiness-simulation-scores .simulation-up {
+  color: var(--mint);
+  font-weight: 750;
+}
+
+.readiness-simulation-scores .simulation-down {
+  color: var(--red);
+  font-weight: 750;
+}
+
+.readiness-simulation-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 9px;
+}
+
+.readiness-simulation-control {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface2);
+}
+
+.readiness-simulation-control > span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.readiness-simulation-control select {
+  width: 100%;
+  min-height: 36px;
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 11px;
+}
+
+.readiness-simulation-control select:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+}
+
+.critical-blocker-summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, var(--red) 35%, var(--line));
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--red) 5%, var(--surface2));
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.critical-blocker-summary strong {
+  color: var(--text);
+  font-size: 16px;
+}
+
+.radar-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 220px;
+  padding: clamp(22px, 4vw, 36px);
+  border-top: 2px solid var(--accent);
+  background:
+    radial-gradient(ellipse at 82% 50%, color-mix(in srgb, var(--mint) 12%, transparent), transparent 38%),
+    linear-gradient(145deg, var(--panel), var(--surface2));
+}
+
+.radar-summary-copy {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+}
+
+.radar-summary-copy h2 {
+  margin: 0;
+  font-size: clamp(25px, 4vw, 36px);
+  letter-spacing: -.045em;
+}
+
+.radar-summary-copy p {
+  max-width: 470px;
+  margin: 2px 0 0;
+}
+
+.readiness-score {
+  color: var(--mint);
+  font-size: clamp(38px, 6vw, 56px);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.readiness-label {
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.readiness-ring {
+  width: clamp(130px, 20vw, 190px);
+  flex: 0 0 auto;
+  overflow: visible;
+}
+
+.readiness-track,
+.readiness-progress {
+  fill: none;
+  stroke-width: 8;
+}
+
+.readiness-track {
+  stroke: var(--line);
+}
+
+.readiness-progress {
+  stroke: var(--mint);
+  stroke-linecap: round;
+  transform: rotate(-90deg);
+  transform-origin: 55px 55px;
+  transition: stroke-dashoffset .35s ease;
+}
+
+.readiness-ring-value {
+  fill: var(--text);
+  font-size: 20px;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.readiness-ring-label {
+  fill: var(--muted);
+  font-size: 7px;
+  letter-spacing: 1px;
+}
+
+.readiness-dimensions,
+.risk-list,
+.prioritized-questions {
+  display: grid;
+  gap: 14px;
+}
+
+.readiness-dimensions h3,
+.risk-list h3,
+.prioritized-questions h3 {
+  margin: 0;
+}
+
+.readiness-dimension {
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface2);
+}
+
+.readiness-dimension.status-confirmed {
+  border-left: 3px solid var(--mint);
+}
+
+.readiness-dimension.status-unclear {
+  border-left: 3px solid var(--amber);
+}
+
+.readiness-dimension.status-missing {
+  border-left: 3px solid var(--red);
+}
+
+.readiness-dimension.status-not-applicable {
+  opacity: .7;
+}
+
+.readiness-dimension-heading strong,
+.dimension-result strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.readiness-dimension-heading small {
+  display: block;
+  margin-top: 3px;
+}
+
+.dimension-result {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-pill,
+.risk-badge {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 9px;
+  font-size: 10px;
+  font-weight: 750;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.status-confirmed,
+.risk-low {
+  color: var(--mint);
+}
+
+.status-unclear,
+.risk-medium {
+  color: var(--amber);
+}
+
+.status-missing,
+.risk-high {
+  color: var(--red);
+}
+
+.status-not-applicable {
+  color: var(--muted);
+}
+
+.readiness-bar {
+  height: 7px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: var(--line);
+}
+
+.readiness-bar i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent), var(--mint));
+  transition: width .3s ease;
+}
+
+.dimension-explanation {
+  font-size: 11px;
+}
+
+.readiness-counts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.readiness-counts div {
+  display: grid;
+  gap: 3px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  text-align: center;
+}
+
+.readiness-counts strong {
+  font-size: 22px;
+  font-variant-numeric: tabular-nums;
+}
+
+.readiness-counts span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.risk-level-legend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.risk-level-legend small {
+  flex-basis: 100%;
+}
+
+.risk-badge.risk-critical {
+  border-color: color-mix(in srgb, var(--red) 60%, var(--line));
+  background: color-mix(in srgb, var(--red) 12%, transparent);
+  color: var(--red);
+}
+
+.risk-badge.risk-high {
+  border-color: color-mix(in srgb, var(--amber) 55%, var(--line));
+  background: color-mix(in srgb, var(--amber) 10%, transparent);
+  color: var(--amber);
+}
+
+.risk-badge.risk-medium {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+  background: color-mix(in srgb, var(--accent) 9%, transparent);
+  color: var(--accent);
+}
+
+.risk-badge.risk-low {
+  border-color: color-mix(in srgb, var(--mint) 40%, var(--line));
+  background: color-mix(in srgb, var(--mint) 8%, transparent);
+}
+
+.risk-card {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--amber);
+  border-radius: 12px;
+  background: var(--surface2);
+}
+
+.risk-card h4 {
+  margin: 0;
+}
+
+.risk-card p {
+  margin: 10px 0 0;
+}
+
+.risk-card-critical {
+  border-left-color: var(--red);
+}
+
+.risk-card-high {
+  border-left-color: var(--amber);
+}
+
+.risk-card-low {
+  border-left-color: var(--mint);
+}
+
+.priority-question {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface2);
+  color: var(--text);
+  text-align: left;
+}
+
+.priority-question:hover {
+  border-color: var(--accent);
+}
+
+.priority-question small {
+  font-size: 11px;
+}
+
+.effective-weight {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 620px) {
+  .risk-distribution {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .readiness-simulation-scores {
+    grid-template-columns: 1fr auto 1fr;
+    gap: 8px;
+  }
+
+  .readiness-simulation-scores > span:last-child {
+    grid-column: 1 / -1;
+    text-align: right;
+  }
+
+  .radar-summary {
+    align-items: flex-start;
+  }
+
+  .readiness-ring {
+    width: 112px;
+  }
+
+  .readiness-counts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .readiness-progress,
+  .readiness-bar i {
+    transition: none;
+  }
+}

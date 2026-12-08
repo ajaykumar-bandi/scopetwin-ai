@@ -1,0 +1,554 @@
+{
+  "categories": [
+    {
+      "id": "ecommerce",
+      "name": "E-commerce",
+      "keywords": [
+        { "term": "e-commerce", "weight": 5 },
+        { "term": "online store", "weight": 5 },
+        { "term": "shopping cart", "weight": 4 },
+        { "term": "checkout", "weight": 3 },
+        { "term": "product catalog", "weight": 4 },
+        { "term": "online ordering", "weight": 2 }
+      ],
+      "commonRequirements": [
+        "Product catalog with search, categories, pricing, and product detail content.",
+        "Cart, checkout, order confirmation, and a defined payment provider.",
+        "Shipping or pickup options, tax handling, returns, and order notifications."
+      ],
+      "importantDecisions": [
+        "Which customer and administrator roles can browse, purchase, and manage orders?",
+        "Which payment, shipping, tax, inventory, and notification services are required?",
+        "How are product variants, discounts, refunds, and cancellations handled?"
+      ],
+      "constraints": [
+        "Payment data should be handled by an approved provider; never store raw card details in the application.",
+        "Confirm applicable privacy, tax, accessibility, and consumer-protection requirements with the owner."
+      ],
+      "dependencies": [
+        "Product images, descriptions, prices, and stock data must be supplied or imported.",
+        "Payment, shipping, tax, email, and domain accounts may require configuration and credentials."
+      ],
+      "potentialRisks": [
+        "Unclear inventory or refund rules can cause overselling and customer disputes.",
+        "Payment-provider, tax, or shipping integration choices can change scope and launch readiness."
+      ],
+      "acceptanceCriteria": [
+        "A customer can find an available product, complete a test purchase, and see an order confirmation.",
+        "Unavailable stock, failed payment, cancellation, and refund paths behave as agreed."
+      ],
+      "clarificationQuestions": [
+        "Which products, variants, prices, and stock source must be included at launch?",
+        "Which payment, shipping or pickup, tax, and return rules should checkout support?",
+        "Which roles need access to orders, inventory, refunds, and product management?"
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Education",
+      "keywords": [
+        { "term": "learning management system", "weight": 5 },
+        { "term": "online course", "weight": 4 },
+        { "term": "school", "weight": 3 },
+        { "term": "student", "weight": 2 },
+        { "term": "classroom", "weight": 3 },
+        { "term": "course enrollment", "weight": 4 }
+      ],
+      "commonRequirements": [
+        "Learner, instructor, and administrator roles with appropriate access.",
+        "Course or class content, enrollment, progress tracking, and completion rules.",
+        "Assessment, feedback, and learner communications when required."
+      ],
+      "importantDecisions": [
+        "Are courses self-paced, scheduled, cohort-based, or delivered in a classroom?",
+        "Who creates content, enrolls learners, grades work, and manages the roster?",
+        "What progress, assessment, certificate, or reporting data is required?"
+      ],
+      "constraints": [
+        "Confirm accessibility, student-data privacy, age-related, and institution-specific policies.",
+        "Define supported content formats, learner devices, and any low-bandwidth needs."
+      ],
+      "dependencies": [
+        "Course materials, enrollment lists, grading rules, and instructor ownership must be agreed.",
+        "Video, identity, email, classroom, or student-information integrations may be needed."
+      ],
+      "potentialRisks": [
+        "Unclear grading and completion rules can make learner progress inaccurate.",
+        "Student data or inaccessible learning materials can create privacy and participation issues."
+      ],
+      "acceptanceCriteria": [
+        "A learner can access an assigned course and complete an agreed learning activity.",
+        "Instructor access, progress records, and assessment outcomes match the agreed rules."
+      ],
+      "clarificationQuestions": [
+        "Which learner, instructor, and administrator roles and permissions are required?",
+        "How are enrollment, course progress, assessment, grading, and completion determined?",
+        "Which content formats, accessibility needs, and student-data policies apply?"
+      ]
+    },
+    {
+      "id": "healthcare",
+      "name": "Healthcare",
+      "keywords": [
+        { "term": "healthcare", "weight": 5 },
+        { "term": "patient portal", "weight": 5 },
+        { "term": "clinic", "weight": 3 },
+        { "term": "medical records", "weight": 4 },
+        { "term": "appointment booking", "weight": 3 },
+        { "term": "telehealth", "weight": 4 }
+      ],
+      "commonRequirements": [
+        "Patient, clinician, and staff workflows with explicit role-based access.",
+        "Appointment, communication, or record workflows only as approved for the intended use.",
+        "Auditability, consent, retention, and secure access requirements defined by the organization."
+      ],
+      "importantDecisions": [
+        "Does the product handle health information, clinical workflows, or only public information?",
+        "Which appointment, record, identity, messaging, or clinical systems must integrate?",
+        "Who can view, change, export, and retain each class of information?"
+      ],
+      "constraints": [
+        "Have qualified privacy, security, and compliance owners determine applicable rules before handling health data.",
+        "Do not present software output as diagnosis or treatment advice without an explicitly approved scope."
+      ],
+      "dependencies": [
+        "Clinical owner, data classification, consent language, and retention policy must be supplied.",
+        "Identity, scheduling, record, messaging, or hosting integrations need approved access."
+      ],
+      "potentialRisks": [
+        "Inappropriate access or retention of sensitive health information can cause serious harm.",
+        "Unvalidated clinical workflows or unclear ownership can make information unsafe or unreliable."
+      ],
+      "acceptanceCriteria": [
+        "Role and access tests show users can access only the information authorized for their role.",
+        "Approved workflows, audit events, consent handling, and error paths pass owner review."
+      ],
+      "clarificationQuestions": [
+        "Will the system store or transmit patient or other sensitive health information?",
+        "Which roles, clinical workflows, external systems, and data-retention rules are in scope?",
+        "Who will approve privacy, security, clinical safety, and compliance requirements?"
+      ]
+    },
+    {
+      "id": "restaurant",
+      "name": "Restaurant",
+      "keywords": [
+        { "term": "restaurant", "weight": 5 },
+        { "term": "food ordering", "weight": 4 },
+        { "term": "menu", "weight": 2 },
+        { "term": "table reservation", "weight": 4 },
+        { "term": "takeaway", "weight": 3 },
+        { "term": "delivery order", "weight": 3 }
+      ],
+      "commonRequirements": [
+        "Menu items, prices, availability, dietary or allergen information, and opening hours.",
+        "Reservation, pickup, delivery, or in-person ordering flow as applicable.",
+        "Staff workflow for accepting, updating, and completing orders or reservations."
+      ],
+      "importantDecisions": [
+        "Which order channels, service areas, pickup windows, and reservation rules are supported?",
+        "Who updates menus, availability, prices, and order status?",
+        "Are payments collected online, in person, or both?"
+      ],
+      "constraints": [
+        "Confirm allergen and dietary information ownership and how updates are reviewed.",
+        "Define opening hours, capacity, delivery radius, and peak-time operational limits."
+      ],
+      "dependencies": [
+        "Current menu, prices, images, hours, location, and service-area details must be supplied.",
+        "Payment, map, delivery, email, or point-of-sale integrations may require access."
+      ],
+      "potentialRisks": [
+        "Stale menu availability, hours, or allergen information can mislead customers.",
+        "Unclear order acceptance and cancellation rules can disrupt staff workflows."
+      ],
+      "acceptanceCriteria": [
+        "A customer can complete an agreed reservation or order and receive accurate confirmation.",
+        "Staff can update availability and process the order through the agreed workflow."
+      ],
+      "clarificationQuestions": [
+        "Should customers reserve tables, order pickup, request delivery, or use more than one flow?",
+        "Who maintains menu items, prices, availability, opening hours, and allergen details?",
+        "Which payment, delivery-area, cancellation, and order-status rules should apply?"
+      ]
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfolio",
+      "keywords": [
+        { "term": "portfolio website", "weight": 5 },
+        { "term": "personal portfolio", "weight": 5 },
+        { "term": "case studies", "weight": 3 },
+        { "term": "creative portfolio", "weight": 4 },
+        { "term": "resume website", "weight": 4 },
+        { "term": "showcase projects", "weight": 3 }
+      ],
+      "commonRequirements": [
+        "Profile, selected projects, case-study details, and clear contact information.",
+        "Responsive presentation of images, work samples, and project outcomes.",
+        "Content editing and publishing workflow if the owner will update the portfolio."
+      ],
+      "importantDecisions": [
+        "Which audience, role, services, and projects should the portfolio emphasize?",
+        "Are project details, client names, images, or outcomes cleared for publication?",
+        "Is a contact form, resume download, booking flow, or content management needed?"
+      ],
+      "constraints": [
+        "Confirm ownership, attribution, permissions, and confidentiality for every published work sample.",
+        "Set image, video, accessibility, performance, and personal-data expectations."
+      ],
+      "dependencies": [
+        "Approved biography, project descriptions, media assets, and contact details are needed.",
+        "Domain, hosting, analytics, or content-management access may be required."
+      ],
+      "potentialRisks": [
+        "Unapproved client material or unsupported claims may expose confidential information.",
+        "Large media files or unclear navigation can reduce usability and load speed."
+      ],
+      "acceptanceCriteria": [
+        "Visitors can understand the owner's focus, review selected work, and use the agreed contact path.",
+        "Published content is approved, readable on mobile, and meets agreed accessibility checks."
+      ],
+      "clarificationQuestions": [
+        "Who is the target audience, and what work or services should the portfolio prioritize?",
+        "Which project materials are approved to publish, and what attribution is required?",
+        "Do you need a contact form, resume download, content editor, or analytics?"
+      ]
+    },
+    {
+      "id": "saas",
+      "name": "SaaS",
+      "keywords": [
+        { "term": "saas", "weight": 5 },
+        { "term": "subscription software", "weight": 5 },
+        { "term": "multi-tenant", "weight": 5 },
+        { "term": "tenant management", "weight": 4 },
+        { "term": "subscription billing", "weight": 4 },
+        { "term": "software as a service", "weight": 5 }
+      ],
+      "commonRequirements": [
+        "Account creation, authentication, user roles, and organization or tenant boundaries.",
+        "Plan, subscription lifecycle, usage limits, and billing rules if monetized.",
+        "Support, administration, audit, data export, and account closure workflows."
+      ],
+      "importantDecisions": [
+        "Is data isolated per person, organization, tenant, or a combination?",
+        "Which plans, trials, usage limits, billing events, and cancellation rules apply?",
+        "What service availability, support response, and data portability commitments are expected?"
+      ],
+      "constraints": [
+        "Tenant isolation, authorization, privacy, backup, and deletion behavior must be designed and tested.",
+        "Do not promise uptime, compliance, or data residency until operational requirements are approved."
+      ],
+      "dependencies": [
+        "Identity, billing, email, monitoring, support, and data-storage services may be required.",
+        "Plan definitions, tenant model, usage metrics, and service ownership must be agreed."
+      ],
+      "potentialRisks": [
+        "Weak tenant isolation can expose one customer's data to another.",
+        "Undefined billing and usage rules can produce incorrect charges or difficult cancellations."
+      ],
+      "acceptanceCriteria": [
+        "Users from separate tenants cannot read or change each other's protected data.",
+        "Plan changes, limits, billing state, and account closure follow documented test cases."
+      ],
+      "clarificationQuestions": [
+        "Who are the tenant types, user roles, and administrators, and how should data be isolated?",
+        "Which plans, trials, usage limits, payment events, and cancellation rules are required?",
+        "What backup, support, availability, audit, and data-export expectations apply?"
+      ]
+    },
+    {
+      "id": "agriculture",
+      "name": "Agriculture",
+      "keywords": [
+        { "term": "agriculture", "weight": 5 },
+        { "term": "farm management", "weight": 5 },
+        { "term": "crop monitoring", "weight": 4 },
+        { "term": "irrigation", "weight": 3 },
+        { "term": "livestock", "weight": 3 },
+        { "term": "field operations", "weight": 3 }
+      ],
+      "commonRequirements": [
+        "Farm, field, crop, livestock, equipment, or seasonal records appropriate to the workflow.",
+        "Field activity, observation, task, and input tracking with dates and responsible users.",
+        "Mobile-friendly or offline-capable capture when connectivity is unreliable."
+      ],
+      "importantDecisions": [
+        "Which farm assets, crops, seasons, locations, and measures are tracked?",
+        "Does the workflow need mapping, sensor data, weather data, or equipment integrations?",
+        "Which staff roles can record, approve, and report on field activities?"
+      ],
+      "constraints": [
+        "Confirm local units, calendars, connectivity, device conditions, and data-retention needs.",
+        "Sensor readings and third-party data may be delayed, incomplete, or location-dependent."
+      ],
+      "dependencies": [
+        "Field boundaries, crop or livestock records, operational terminology, and user ownership are needed.",
+        "Maps, weather, sensor, or machinery systems may require devices and integration access."
+      ],
+      "potentialRisks": [
+        "Poor connectivity or inconsistent units can cause missing or misleading field records.",
+        "Unverified sensor or weather data may be mistaken for authoritative operational advice."
+      ],
+      "acceptanceCriteria": [
+        "A field user can record and later synchronize an agreed activity under expected connectivity conditions.",
+        "Reports show the correct farm, field, period, units, and source data."
+      ],
+      "clarificationQuestions": [
+        "Which farms, fields, crops or livestock, seasons, and activities must be tracked?",
+        "Where must the system work offline, and which mobile devices or sensors are involved?",
+        "Which units, maps, reports, and staff permissions are required?"
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "Finance",
+      "keywords": [
+        { "term": "financial services", "weight": 5 },
+        { "term": "banking", "weight": 4 },
+        { "term": "investment platform", "weight": 5 },
+        { "term": "loan application", "weight": 4 },
+        { "term": "financial dashboard", "weight": 4 },
+        { "term": "account transactions", "weight": 3 }
+      ],
+      "commonRequirements": [
+        "Defined account, transaction, reporting, or application workflows with explicit roles.",
+        "Audit history, reconciliation, error handling, and access controls appropriate to the use case.",
+        "Clear data sources, calculation definitions, and user-visible status for financial records."
+      ],
+      "importantDecisions": [
+        "Does the product move money, store account data, provide reporting, or offer financial guidance?",
+        "Which institutions, payment providers, data feeds, currencies, and jurisdictions are in scope?",
+        "Who approves transactions, corrections, account access, and financial calculations?"
+      ],
+      "constraints": [
+        "Qualified owners must determine applicable security, privacy, financial, and jurisdictional obligations.",
+        "Financial calculations, balances, and recommendations require explicit definitions and validation."
+      ],
+      "dependencies": [
+        "Approved data sources, account and transaction rules, currency handling, and audit ownership are needed.",
+        "Banking, identity, payment, or reporting integrations require authorized access."
+      ],
+      "potentialRisks": [
+        "Incorrect calculations, stale balances, or duplicate transactions can cause financial harm.",
+        "Insufficient authorization or auditability can permit or conceal unauthorized changes."
+      ],
+      "acceptanceCriteria": [
+        "Representative transaction and calculation cases reconcile against approved expected results.",
+        "Role, audit, error, and data-refresh behavior passes review by the responsible owner."
+      ],
+      "clarificationQuestions": [
+        "Will the product move money, show accounts, support applications, or provide financial guidance?",
+        "Which data sources, currencies, regions, roles, and approval rules apply?",
+        "Who defines and verifies calculations, reconciliation, audit, privacy, and security controls?"
+      ]
+    },
+    {
+      "id": "mobile-applications",
+      "name": "Mobile applications",
+      "keywords": [
+        { "term": "mobile application", "weight": 5 },
+        { "term": "mobile app", "weight": 5 },
+        { "term": "android app", "weight": 4 },
+        { "term": "ios app", "weight": 4 },
+        { "term": "push notifications", "weight": 3 },
+        { "term": "app store", "weight": 3 }
+      ],
+      "commonRequirements": [
+        "Target platforms, supported device sizes, account flows, and core offline or online behavior.",
+        "Navigation, permissions, notifications, and device capabilities only when needed.",
+        "Release, update, crash reporting, and support workflow for the chosen distribution channel."
+      ],
+      "importantDecisions": [
+        "Which platforms and minimum operating-system versions must be supported?",
+        "Which features require camera, location, contacts, notifications, or background access?",
+        "Is the app native, cross-platform, or a responsive web application?"
+      ],
+      "constraints": [
+        "Confirm store policies, device support, privacy disclosures, accessibility, and release ownership.",
+        "Network loss, battery use, device permissions, and small-screen layouts affect implementation."
+      ],
+      "dependencies": [
+        "Developer accounts, device test coverage, app signing, API access, and store assets may be required.",
+        "Push notifications, maps, payments, and identity services require platform configuration."
+      ],
+      "potentialRisks": [
+        "Unclear platform scope or store review can delay availability.",
+        "Permission misuse, offline data conflicts, or unsupported devices can break key workflows."
+      ],
+      "acceptanceCriteria": [
+        "The agreed user journeys work on the target platforms and supported device sizes.",
+        "Permission denial, offline or weak network, and update paths behave as specified."
+      ],
+      "clarificationQuestions": [
+        "Which platforms, devices, operating-system versions, and distribution channels are required?",
+        "Which features need offline access, push notifications, camera, location, or other permissions?",
+        "Who owns app-store accounts, signing, release testing, and ongoing support?"
+      ]
+    },
+    {
+      "id": "ai-applications",
+      "name": "AI applications",
+      "keywords": [
+        { "term": "artificial intelligence", "weight": 5 },
+        { "term": "machine learning", "weight": 5 },
+        { "term": "large language model", "weight": 5 },
+        { "term": "AI assistant", "weight": 5 },
+        { "term": "chatbot", "weight": 4 },
+        { "term": "generative AI", "weight": 5 }
+      ],
+      "commonRequirements": [
+        "Specific user task, input and output formats, expected quality, and failure behavior.",
+        "Evaluation examples, human review points, and escalation paths for uncertain output.",
+        "Data sources, retention, access, and grounding requirements for model inputs and results."
+      ],
+      "importantDecisions": [
+        "Which tasks may the model assist with, and which decisions must remain with a person?",
+        "What sources, model providers, output formats, and response-time expectations are allowed?",
+        "How are correctness, safety, bias, privacy, and unacceptable outputs evaluated?"
+      ],
+      "constraints": [
+        "Never treat generated text as verified fact without an agreed evidence and review process.",
+        "Confirm data handling, provider terms, user consent, retention, and acceptable cost limits."
+      ],
+      "dependencies": [
+        "Approved prompts, source content, evaluation examples, and domain-owner review are needed.",
+        "Model credentials, quotas, monitoring, and any retrieval corpus require explicit ownership."
+      ],
+      "potentialRisks": [
+        "Unverified or biased output can mislead users or expose sensitive information.",
+        "Model changes, quota limits, latency, or prompt injection can affect reliability."
+      ],
+      "acceptanceCriteria": [
+        "Representative evaluations meet agreed quality thresholds and unsupported outputs are identified.",
+        "Sensitive, unsafe, uncertain, and unavailable-model cases follow the agreed fallback and review path."
+      ],
+      "clarificationQuestions": [
+        "What exact task should AI perform, and what actions or decisions must remain human-controlled?",
+        "Which source data, provider, retention rules, quotas, and output formats are allowed?",
+        "How will accuracy, safety, privacy, and human review be measured and tested?"
+      ]
+    },
+    {
+      "id": "inventory-management",
+      "name": "Inventory management",
+      "keywords": [
+        { "term": "inventory management", "weight": 5 },
+        { "term": "stock management", "weight": 5 },
+        { "term": "warehouse management", "weight": 5 },
+        { "term": "stock levels", "weight": 3 },
+        { "term": "sku tracking", "weight": 4 },
+        { "term": "purchase orders", "weight": 3 }
+      ],
+      "commonRequirements": [
+        "Product or item identifiers, locations, stock levels, and movement history.",
+        "Receiving, transfer, adjustment, reservation, and stock-count workflows as required.",
+        "Alerts, reporting, and permissions for staff who change inventory."
+      ],
+      "importantDecisions": [
+        "Are quantities tracked by SKU, lot, serial number, location, or unit of measure?",
+        "How are purchasing, receiving, reservations, returns, and stock adjustments approved?",
+        "Which system is authoritative, and how often must inventory synchronize?"
+      ],
+      "constraints": [
+        "Define units, precision, audit history, access control, and acceptable synchronization delay.",
+        "Barcode devices, network coverage, and existing data quality may constrain workflows."
+      ],
+      "dependencies": [
+        "Item catalog, opening balances, location structure, suppliers, and stock policies are needed.",
+        "Point-of-sale, accounting, purchasing, barcode, or warehouse systems may need integration."
+      ],
+      "potentialRisks": [
+        "Concurrent changes or duplicate imports can cause inaccurate stock counts.",
+        "Unclear ownership of adjustments can conceal losses or create fulfillment failures."
+      ],
+      "acceptanceCriteria": [
+        "Receiving, movement, adjustment, and count workflows produce the expected stock by location.",
+        "Concurrent edits, audit history, low-stock rules, and synchronization are tested with sample data."
+      ],
+      "clarificationQuestions": [
+        "Which items, SKUs, locations, units, lots, or serial numbers need tracking?",
+        "How should receiving, transfers, returns, adjustments, and stock counts be approved?",
+        "Which existing systems are authoritative, and what synchronization delay is acceptable?"
+      ]
+    },
+    {
+      "id": "general-websites",
+      "name": "General websites",
+      "keywords": [
+        { "term": "website", "weight": 2 },
+        { "term": "web site", "weight": 2 },
+        { "term": "web application", "weight": 2 },
+        { "term": "landing page", "weight": 2 },
+        { "term": "company site", "weight": 3 },
+        { "term": "business website", "weight": 3 }
+      ],
+      "commonRequirements": [
+        "Defined audience, purpose, pages, content owner, and primary visitor action.",
+        "Responsive navigation, readable content, accessible interactions, and contact path.",
+        "Hosting, domain, privacy notice, analytics, and content-update ownership as needed."
+      ],
+      "importantDecisions": [
+        "Which pages, languages, calls to action, and content-management features are in scope?",
+        "Who supplies, approves, and updates copy, imagery, brand assets, and legal text?",
+        "What devices, accessibility needs, performance expectations, and integrations matter?"
+      ],
+      "constraints": [
+        "Confirm privacy, cookie, accessibility, content rights, and supported-browser expectations.",
+        "Set hosting, domain, analytics, and maintenance ownership before launch."
+      ],
+      "dependencies": [
+        "Approved brand assets, page content, domain access, and content reviewers are needed.",
+        "Forms, email, maps, analytics, or content-management services may require configuration."
+      ],
+      "potentialRisks": [
+        "Late or unapproved content can block delivery even when the site is technically complete.",
+        "Unclear ownership of forms, privacy text, analytics, or maintenance can cause launch issues."
+      ],
+      "acceptanceCriteria": [
+        "Visitors can complete the agreed primary action on mobile and desktop.",
+        "Approved pages, links, forms, accessibility checks, and launch configuration pass review."
+      ],
+      "clarificationQuestions": [
+        "Who is the target audience, and what should visitors be able to do?",
+        "Which pages, languages, content, integrations, and editing capabilities are required?",
+        "Who owns domain, hosting, privacy, accessibility, content approvals, and ongoing updates?"
+      ]
+    }
+  ],
+  "fallbackChecklist": {
+    "commonRequirements": [
+      "Define the problem, intended users, primary goals, and measurable outcomes.",
+      "List core workflows, inputs, outputs, roles, permissions, and important data.",
+      "Clarify the supported platforms, external integrations, and operational ownership."
+    ],
+    "importantDecisions": [
+      "What is in scope, explicitly out of scope, and required for the first release?",
+      "Which users, roles, approvals, and end-to-end workflows must be supported?",
+      "Which data sources, integrations, volumes, retention, and quality rules apply?"
+    ],
+    "constraints": [
+      "Confirm privacy, security, accessibility, compatibility, budget, deadline, and policy constraints.",
+      "Define availability, performance, support, deployment, and maintenance expectations only when needed."
+    ],
+    "dependencies": [
+      "Identify decision makers, subject-matter reviewers, content owners, and data owners.",
+      "List external services, existing systems, access approvals, and delivery-team dependencies."
+    ],
+    "potentialRisks": [
+      "Unclear acceptance criteria, ownership, or scope can cause rework and delivery delays.",
+      "Unverified data, external dependencies, or operational assumptions can invalidate the proposed workflow."
+    ],
+    "acceptanceCriteria": [
+      "Representative user journeys and role permissions pass agreed examples and edge cases.",
+      "Data, error handling, accessibility, performance, and deployment checks meet explicitly agreed thresholds."
+    ],
+    "clarificationQuestions": [
+      "Who will use the project, what problem should it solve, and how will success be measured?",
+      "Which workflows, features, roles, and outcomes are required for the first release?",
+      "What data, integrations, constraints, dependencies, budget, and deadlines must be considered?",
+      "What examples and measurable checks will prove the delivered work is acceptable?"
+    ]
+  }
+}
