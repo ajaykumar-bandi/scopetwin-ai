@@ -38,3 +38,7 @@ playwright-report/
 test-results/.playwright-mcp/
 .tsupgrader/
 ScopeTwin_Auth_Addon/
+
+.scopetwin-production-backup/
+
+ScopeTwin_Production_Fix/

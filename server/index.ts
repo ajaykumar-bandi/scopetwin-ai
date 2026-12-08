@@ -255,6 +255,8 @@ const errorHandler: ErrorRequestHandler = (error, _request, response, _next) => 
   });
 };
 
+// ScopeTwin JSON API fallback
+app.use('/api', (_req, res) => { res.status(404).json({message:'API route not found'}); });
 app.use(errorHandler);
 if (!process.env.VERCEL) {
   app.listen(port, () => {
