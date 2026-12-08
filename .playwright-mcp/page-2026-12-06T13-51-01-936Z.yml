@@ -1,0 +1,68 @@
+- generic [ref=f10e3]:
+  - banner [ref=f10e4]:
+    - link "ScopeTwin home" [ref=f10e5] [cursor=pointer]:
+      - /url: "#home"
+      - generic [ref=f10e6]: ScopeTwin AI
+    - navigation [ref=f10e13]:
+      - link "Features" [ref=f10e14] [cursor=pointer]:
+        - /url: "#features"
+      - link "How it works" [ref=f10e15] [cursor=pointer]:
+        - /url: "#process"
+    - button "Launch studio" [ref=f10e16] [cursor=pointer]
+  - main [ref=f10e20]:
+    - generic [ref=f10e21]:
+      - generic [ref=f10e172]: THE SCOPE INTELLIGENCE STUDIO
+      - heading "One request. Multiple possibilities. One clear scope." [level=1] [ref=f10e174]: One request.Multiple possibilities.One clear scope.
+      - paragraph [ref=f10e175]: Turn uncertain client messages into evidence-backed, actionable project briefs. Clarify before you build.
+      - generic [ref=f10e176]:
+        - button "Start clarifying" [ref=f10e177] [cursor=pointer]
+        - button "Explore demo" [ref=f10e180] [cursor=pointer]
+      - generic [ref=f10e181]: Built for freelancers and small development teams · No account needed
+    - generic [ref=f10e182]:
+      - generic [ref=f10e183]: THE INTELLIGENCE TOOLKIT
+      - heading "Every uncertainty, made visible." [level=2] [ref=f10e184]
+      - generic [ref=f10e185]:
+        - article [ref=f10e186]:
+          - generic [ref=f10e192]: "01"
+          - heading "Evidence Lens" [level=3] [ref=f10e193]
+          - paragraph [ref=f10e194]: Trace every requirement to the original wording.
+        - article [ref=f10e195]:
+          - generic [ref=f10e200]: "02"
+          - heading "Scope Twins" [level=3] [ref=f10e201]
+          - paragraph [ref=f10e202]: Explore different meanings without assuming facts.
+        - article [ref=f10e203]:
+          - generic [ref=f10e209]: "03"
+          - heading "Decision Canvas" [level=3] [ref=f10e210]
+          - paragraph [ref=f10e211]: See which decisions block the next step.
+        - article [ref=f10e212]:
+          - generic [ref=f10e220]: "04"
+          - heading "Risk Radar" [level=3] [ref=f10e221]
+          - paragraph [ref=f10e222]: Measure clarity with transparent weights.
+        - article [ref=f10e223]:
+          - generic [ref=f10e227]: "05"
+          - heading "Clarification Lab" [level=3] [ref=f10e228]
+          - paragraph [ref=f10e229]: Ask the questions that resolve uncertainty.
+        - article [ref=f10e230]:
+          - generic [ref=f10e234]: "06"
+          - heading "Brief Studio" [level=3] [ref=f10e235]
+          - paragraph [ref=f10e236]: Edit and share a reviewable brief.
+    - generic [ref=f10e237]:
+      - generic [ref=f10e238]: FROM REQUEST TO RESOLUTION
+      - heading "Stop guessing. Start clarifying." [level=2] [ref=f10e239]
+      - generic [ref=f10e240]:
+        - generic [ref=f10e241]:
+          - generic [ref=f10e242]: "01"
+          - heading "Paste a request" [level=3] [ref=f10e243]
+        - generic [ref=f10e244]:
+          - generic [ref=f10e245]: "02"
+          - heading "Explore scope twins" [level=3] [ref=f10e246]
+        - generic [ref=f10e247]:
+          - generic [ref=f10e248]: "03"
+          - heading "Resolve decisions" [level=3] [ref=f10e249]
+        - generic [ref=f10e250]:
+          - generic [ref=f10e251]: "04"
+          - heading "Review & hand off" [level=3] [ref=f10e252]
+      - button "Open the workspace" [ref=f10e253] [cursor=pointer]
+  - contentinfo [ref=f10e256]:
+    - generic [ref=f10e257]: ScopeTwin AI
+    - generic [ref=f10e264]: AI-HACKERS · CodeAstra India · Frontend prototype

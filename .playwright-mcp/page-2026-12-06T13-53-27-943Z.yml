@@ -1,0 +1,61 @@
+- generic [ref=f12e1]:
+  - generic [ref=f12e4]:
+    - complementary [ref=f12e5]:
+      - link "ScopeTwin AI" [ref=f12e6] [cursor=pointer]:
+        - /url: "#home"
+      - generic [ref=f12e14]: INTELLIGENCE STUDIO
+      - button "New analysis" [active] [ref=f12e15] [cursor=pointer]
+      - button "Evidence Lens" [ref=f12e18] [cursor=pointer]
+      - button "Scope Twins" [ref=f12e24] [cursor=pointer]
+      - button "Decision Canvas" [ref=f12e29] [cursor=pointer]
+      - button "Risk Radar" [ref=f12e35] [cursor=pointer]
+      - button "Clarification Lab" [ref=f12e45] [cursor=pointer]
+      - button "Brief Studio" [ref=f12e49] [cursor=pointer]
+      - button "Developer Handoff" [ref=f12e53] [cursor=pointer]
+      - generic [ref=f12e58]:
+        - text: Live Gemini mode
+        - paragraph [ref=f12e60]: API key remains on the backend
+        - button "Light theme" [ref=f12e61] [cursor=pointer]
+    - main [ref=f12e68]:
+      - generic [ref=f12e69]:
+        - generic [ref=f12e70]:
+          - text: Workspace
+          - generic [ref=f12e73]: New analysis
+        - button "Home" [ref=f12e74] [cursor=pointer]
+        - generic [ref=f12e104]:
+          - status "Live Gemini · API online" [ref=f12e105]
+          - button "Collapse workspace sidebar" [ref=f12e111] [cursor=pointer]
+          - button "Open command palette" [ref=f12e115] [cursor=pointer]:
+            - generic [ref=f12e118]: Commands
+            - generic [ref=f12e119]: Ctrl K
+          - progressbar "Workflow position" [ref=f12e120]
+      - generic [ref=f12e78]:
+        - generic [ref=f12e79]: Live Gemini mode - Request is analyzed securely by the backend.
+        - generic [ref=f12e83]: 01 / INTAKE
+        - heading "Clarity begins here." [level=1] [ref=f12e757]
+        - paragraph [ref=f12e758]: Paste an authorised client request. Remove sensitive information before analysis.
+        - generic [ref=f12e759]:
+          - generic [ref=f12e760]: Original client request
+          - textbox "Original client request" [ref=f12e761]:
+            - /placeholder: Paste a client message or email here…
+            - text: I need a modern website for my clothing shop. Customers should purchase products online. I need it quickly within an affordable budget.
+          - generic [ref=f12e762]:
+            - generic [ref=f12e763]: 135/8000 characters
+            - button "Clear" [ref=f12e764] [cursor=pointer]
+          - generic [ref=f12e765]:
+            - button "Clothing store example" [ref=f12e766] [cursor=pointer]
+            - button "Restaurant example" [ref=f12e767] [cursor=pointer]
+          - generic [ref=f12e768]:
+            - checkbox "Use live Gemini analysis (your API key stays on the server)" [checked] [ref=f12e769]
+            - text: Use live Gemini analysis (your API key stays on the server)
+          - generic [ref=f12e770]:
+            - checkbox "I have permission to use this request and removed sensitive details." [ref=f12e771]
+            - text: I have permission to use this request and removed sensitive details.
+          - generic [ref=f12e772]:
+            - checkbox "Allow a two-minute in-memory analysis cache for this browser tab (optional)." [ref=f12e773]
+            - text: Allow a two-minute in-memory analysis cache for this browser tab (optional).
+          - button "Analyze request" [disabled] [ref=f12e774]
+  - generic:
+    - link "Skip to main content" [ref=f12e418] [cursor=pointer]:
+      - /url: "#phase-ten-main-content"
+    - status

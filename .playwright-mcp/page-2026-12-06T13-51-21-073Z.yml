@@ -1,0 +1,51 @@
+- generic [ref=f11e4]:
+  - complementary [ref=f11e5]:
+    - link "ScopeTwin AI" [ref=f11e6] [cursor=pointer]:
+      - /url: "#home"
+    - generic [ref=f11e14]: INTELLIGENCE STUDIO
+    - button "New analysis" [ref=f11e15] [cursor=pointer]
+    - button "Evidence Lens" [ref=f11e18] [cursor=pointer]
+    - button "Scope Twins" [ref=f11e24] [cursor=pointer]
+    - button "Decision Canvas" [ref=f11e29] [cursor=pointer]
+    - button "Risk Radar" [ref=f11e35] [cursor=pointer]
+    - button "Clarification Lab" [ref=f11e43] [cursor=pointer]
+    - button "Brief Studio" [ref=f11e47] [cursor=pointer]
+    - button "Developer Handoff" [ref=f11e53] [cursor=pointer]
+    - generic [ref=f11e58]:
+      - text: Live Gemini mode
+      - paragraph [ref=f11e60]: API key remains on the backend
+      - button "Light theme" [ref=f11e61] [cursor=pointer]
+  - main [ref=f11e68]:
+    - generic [ref=f11e69]:
+      - generic [ref=f11e70]:
+        - text: Workspace
+        - generic [ref=f11e73]: Brief Studio
+      - button "Home" [ref=f11e74] [cursor=pointer]
+    - generic [ref=f11e78]:
+      - generic [ref=f11e79]: Live Gemini mode - Request is analyzed securely by the backend.
+      - generic [ref=f11e83]: SCOPE INTELLIGENCE / 7
+      - heading "Brief Studio." [level=1] [ref=f11e84]
+      - generic [ref=f11e85]:
+        - generic [ref=f11e86]:
+          - generic [ref=f11e87]: Confirmed
+          - strong [ref=f11e88]: "02"
+        - generic [ref=f11e89]:
+          - generic [ref=f11e90]: Unclear
+          - strong [ref=f11e91]: "03"
+        - generic [ref=f11e92]:
+          - generic [ref=f11e93]: Missing
+          - strong [ref=f11e94]: "06"
+        - generic [ref=f11e95]:
+          - generic [ref=f11e96]: Readiness
+          - strong [ref=f11e97]: 27%
+      - generic [ref=f11e98]:
+        - generic [ref=f11e99]:
+          - heading "Editable project brief" [level=3] [ref=f11e100]
+          - button "Copy brief" [ref=f11e101] [cursor=pointer]
+        - paragraph [ref=f11e105]: Human-reviewed draft. Unresolved fields remain marked To be confirmed.
+        - textbox "Project brief" [ref=f11e106]: "PROJECT BRIEF Confirmed requirements and decisions: - Clothing shop website (source: website for my clothing shop) - Online purchasing (source: purchase products online) Client clarifications: Scope: To be confirmed Core workflow: To be confirmed Budget: To be confirmed Deadline: To be confirmed Responsibilities: To be confirmed Acceptance criteria: To be confirmed Remaining unclear wording: - Clarify modern — modern - Clarify quickly — quickly - Clarify affordable — affordable Human review required before development."
+        - button "Regenerate draft" [ref=f11e107] [cursor=pointer]
+        - button "Developer handoff" [ref=f11e111] [cursor=pointer]
+      - generic [ref=f11e114]:
+        - button "Previous" [ref=f11e115] [cursor=pointer]
+        - button "Next step" [ref=f11e116] [cursor=pointer]

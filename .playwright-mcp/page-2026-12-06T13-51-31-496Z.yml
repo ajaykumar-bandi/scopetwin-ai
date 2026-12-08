@@ -1,0 +1,44 @@
+- generic [ref=f12e4]:
+  - complementary [ref=f12e5]:
+    - link "ScopeTwin AI" [ref=f12e6] [cursor=pointer]:
+      - /url: "#home"
+    - generic [ref=f12e14]: INTELLIGENCE STUDIO
+    - button "New analysis" [ref=f12e15] [cursor=pointer]
+    - button "Evidence Lens" [ref=f12e18] [cursor=pointer]
+    - button "Scope Twins" [ref=f12e24] [cursor=pointer]
+    - button "Decision Canvas" [ref=f12e29] [cursor=pointer]
+    - button "Risk Radar" [ref=f12e35] [cursor=pointer]
+    - button "Clarification Lab" [ref=f12e45] [cursor=pointer]
+    - button "Brief Studio" [ref=f12e49] [cursor=pointer]
+    - button "Developer Handoff" [ref=f12e53] [cursor=pointer]
+    - generic [ref=f12e58]:
+      - text: Live Gemini mode
+      - paragraph [ref=f12e60]: API key remains on the backend
+      - button "Light theme" [ref=f12e61] [cursor=pointer]
+  - main [ref=f12e68]:
+    - generic [ref=f12e69]:
+      - generic [ref=f12e70]:
+        - text: Workspace
+        - generic [ref=f12e73]: Risk Radar
+      - button "Home" [ref=f12e74] [cursor=pointer]
+    - generic [ref=f12e78]:
+      - generic [ref=f12e79]: Live Gemini mode - Request is analyzed securely by the backend.
+      - generic [ref=f12e83]: SCOPE INTELLIGENCE / 5
+      - heading "Risk Radar." [level=1] [ref=f12e84]
+      - generic [ref=f12e85]:
+        - generic [ref=f12e86]:
+          - generic [ref=f12e87]: Confirmed
+          - strong [ref=f12e88]: "02"
+        - generic [ref=f12e89]:
+          - generic [ref=f12e90]: Unclear
+          - strong [ref=f12e91]: "03"
+        - generic [ref=f12e92]:
+          - generic [ref=f12e93]: Missing
+          - strong [ref=f12e94]: "06"
+        - generic [ref=f12e95]:
+          - generic [ref=f12e96]: Readiness
+          - strong [ref=f12e97]: 27%
+      - status [ref=f12e98]: Loading Risk Radar…
+      - generic [ref=f12e99]:
+        - button "Previous" [ref=f12e100] [cursor=pointer]
+        - button "Next step" [ref=f12e101] [cursor=pointer]

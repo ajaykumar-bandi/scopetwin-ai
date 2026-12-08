@@ -1,0 +1,55 @@
+- generic [ref=f13e4]:
+  - complementary [ref=f13e5]:
+    - link "ScopeTwin AI" [ref=f13e6] [cursor=pointer]:
+      - /url: "#home"
+    - generic [ref=f13e14]: INTELLIGENCE STUDIO
+    - button "New analysis" [ref=f13e15] [cursor=pointer]
+    - button "Evidence Lens" [ref=f13e18] [cursor=pointer]
+    - button "Scope Twins" [ref=f13e24] [cursor=pointer]
+    - button "Decision Canvas" [ref=f13e29] [cursor=pointer]
+    - button "Risk Radar" [ref=f13e35] [cursor=pointer]
+    - button "Clarification Lab" [ref=f13e43] [cursor=pointer]
+    - button "Brief Studio" [ref=f13e47] [cursor=pointer]
+    - button "Developer Handoff" [ref=f13e51] [cursor=pointer]
+    - generic [ref=f13e58]:
+      - text: Live Gemini mode
+      - paragraph [ref=f13e60]: API key remains on the backend
+      - button "Light theme" [ref=f13e61] [cursor=pointer]
+  - main [ref=f13e68]:
+    - generic [ref=f13e69]:
+      - generic [ref=f13e70]:
+        - text: Workspace
+        - generic [ref=f13e73]: Developer Handoff
+      - button "Home" [ref=f13e74] [cursor=pointer]
+    - generic [ref=f13e78]:
+      - generic [ref=f13e79]: Live Gemini mode - Request is analyzed securely by the backend.
+      - generic [ref=f13e83]: SCOPE INTELLIGENCE / 8
+      - heading "Developer Handoff." [level=1] [ref=f13e84]
+      - generic [ref=f13e85]:
+        - generic [ref=f13e86]:
+          - generic [ref=f13e87]: Confirmed
+          - strong [ref=f13e88]: "02"
+        - generic [ref=f13e89]:
+          - generic [ref=f13e90]: Unclear
+          - strong [ref=f13e91]: "03"
+        - generic [ref=f13e92]:
+          - generic [ref=f13e93]: Missing
+          - strong [ref=f13e94]: "06"
+        - generic [ref=f13e95]:
+          - generic [ref=f13e96]: Readiness
+          - strong [ref=f13e97]: 27%
+      - generic [ref=f13e98]:
+        - generic [ref=f13e99]:
+          - heading "Confirmed deliverables" [level=3] [ref=f13e100]
+          - generic [ref=f13e101]:
+            - checkbox "Clothing shop website" [ref=f13e102]
+            - text: Clothing shop website
+          - generic [ref=f13e103]:
+            - checkbox "Online purchasing" [ref=f13e104]
+            - text: Online purchasing
+          - button "Copy checklist" [ref=f13e105] [cursor=pointer]
+        - generic [ref=f13e109]:
+          - heading "Ready for developer review" [level=3] [ref=f13e110]
+          - paragraph [ref=f13e111]: Copy the brief into your own development workflow. ScopeTwin does not build or deploy customer websites.
+          - button "Copy final brief" [ref=f13e112] [cursor=pointer]
+          - button "Copy developer prompt" [ref=f13e116] [cursor=pointer]

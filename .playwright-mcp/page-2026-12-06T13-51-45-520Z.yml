@@ -1,0 +1,332 @@
+- generic [ref=f12e1]:
+  - generic [ref=f12e4]:
+    - complementary [ref=f12e5]:
+      - link "ScopeTwin AI" [ref=f12e6] [cursor=pointer]:
+        - /url: "#home"
+      - generic [ref=f12e14]: INTELLIGENCE STUDIO
+      - button "New analysis" [ref=f12e15] [cursor=pointer]
+      - button "Evidence Lens" [ref=f12e18] [cursor=pointer]
+      - button "Scope Twins" [ref=f12e24] [cursor=pointer]
+      - button "Decision Canvas" [active] [ref=f12e29] [cursor=pointer]
+      - button "Risk Radar" [ref=f12e35] [cursor=pointer]
+      - button "Clarification Lab" [ref=f12e45] [cursor=pointer]
+      - button "Brief Studio" [ref=f12e49] [cursor=pointer]
+      - button "Developer Handoff" [ref=f12e53] [cursor=pointer]
+      - generic [ref=f12e58]:
+        - text: Live Gemini mode
+        - paragraph [ref=f12e60]: API key remains on the backend
+        - button "Light theme" [ref=f12e61] [cursor=pointer]
+    - main [ref=f12e68]:
+      - generic [ref=f12e69]:
+        - generic [ref=f12e70]:
+          - text: Workspace
+          - generic [ref=f12e73]: Decision Canvas
+        - button "Home" [ref=f12e74] [cursor=pointer]
+        - generic [ref=f12e104]:
+          - status "Live Gemini · API online" [ref=f12e105]
+          - button "Collapse workspace sidebar" [ref=f12e111] [cursor=pointer]
+          - button "Open command palette" [ref=f12e115] [cursor=pointer]:
+            - generic [ref=f12e118]: Commands
+            - generic [ref=f12e119]: Ctrl K
+          - progressbar "Workflow position" [ref=f12e120]
+      - generic [ref=f12e78]:
+        - generic [ref=f12e79]: Live Gemini mode - Request is analyzed securely by the backend.
+        - generic [ref=f12e83]: SCOPE INTELLIGENCE / 4
+        - heading "Decision Canvas." [level=1] [ref=f12e428]
+        - generic [ref=f12e85]:
+          - generic [ref=f12e86]:
+            - generic [ref=f12e87]: Confirmed
+            - strong [ref=f12e88]: "02"
+          - generic [ref=f12e89]:
+            - generic [ref=f12e90]: Unclear
+            - strong [ref=f12e91]: "03"
+          - generic [ref=f12e92]:
+            - generic [ref=f12e93]: Missing
+            - strong [ref=f12e94]: "06"
+          - generic [ref=f12e95]:
+            - generic [ref=f12e96]: Readiness
+            - strong [ref=f12e97]: 27%
+        - region "Interactive dependency graph" [ref=f12e429]:
+          - generic [ref=f12e430]:
+            - strong [ref=f12e431]: 20 nodes
+            - generic [ref=f12e432]: 21 directed dependencies
+            - generic [ref=f12e433]: 6 critical blockers
+          - generic [ref=f12e434]: "Prioritized blocker: Resolve budget: Clarify affordable; Resolve budget: To be confirmed; Resolve deadline: To be confirmed; Resolve deliverable: To be confirmed; Resolve feature: To be confirmed; Resolve responsibility: To be confirmed"
+          - generic [ref=f12e435]:
+            - generic "Node status legend" [ref=f12e436]:
+              - generic [ref=f12e437]: Confirmed
+              - generic [ref=f12e439]: Needs review
+              - generic [ref=f12e441]: Missing
+              - generic [ref=f12e443]: Hypothetical
+            - button "Open graph fullscreen" [ref=f12e445] [cursor=pointer]: Fullscreen
+          - application "Dependency graph. Use arrow keys to navigate nodes, and controls to zoom or fit." [ref=f12e447]:
+            - generic [ref=f12e449]:
+              - generic:
+                - generic:
+                  - img:
+                    - group "Edge from decision-3 to requirement-3" [ref=f12e450] [cursor=pointer]:
+                      - generic [ref=f12e453]: Possible
+                  - img:
+                    - group "Edge from decision-4 to requirement-4" [ref=f12e455] [cursor=pointer]:
+                      - generic [ref=f12e458]: Possible
+                  - img:
+                    - group "Edge from decision-5 to requirement-5" [ref=f12e460] [cursor=pointer]:
+                      - generic [ref=f12e463]: Possible
+                  - img:
+                    - group "Edge from decision-5 to requirement-3" [ref=f12e465] [cursor=pointer]:
+                      - generic [ref=f12e468]: Possible
+                  - img:
+                    - group "Edge from decision-5 to requirement-4" [ref=f12e470] [cursor=pointer]:
+                      - generic [ref=f12e473]: Possible
+                  - img:
+                    - group "Edge from decision-6 to requirement-6" [ref=f12e475] [cursor=pointer]:
+                      - generic [ref=f12e478]: Possible
+                  - img:
+                    - group "Edge from decision-6 to requirement-3" [ref=f12e480] [cursor=pointer]:
+                      - generic [ref=f12e483]: Possible
+                  - img:
+                    - group "Edge from decision-6 to requirement-4" [ref=f12e485] [cursor=pointer]:
+                      - generic [ref=f12e488]: Possible
+                  - img:
+                    - group "Edge from decision-7 to requirement-7" [ref=f12e490] [cursor=pointer]:
+                      - generic [ref=f12e493]: Possible
+                  - img:
+                    - group "Edge from decision-7 to requirement-3" [ref=f12e495] [cursor=pointer]:
+                      - generic [ref=f12e498]: Possible
+                  - img:
+                    - group "Edge from decision-7 to requirement-4" [ref=f12e500] [cursor=pointer]:
+                      - generic [ref=f12e503]: Possible
+                  - img:
+                    - group "Edge from decision-8 to requirement-8" [ref=f12e505] [cursor=pointer]:
+                      - generic [ref=f12e508]: Possible
+                  - img:
+                    - group "Edge from decision-8 to requirement-3" [ref=f12e510] [cursor=pointer]:
+                      - generic [ref=f12e513]: Possible
+                  - img:
+                    - group "Edge from decision-8 to requirement-4" [ref=f12e515] [cursor=pointer]:
+                      - generic [ref=f12e518]: Possible
+                  - img:
+                    - group "Edge from decision-9 to requirement-9" [ref=f12e520] [cursor=pointer]:
+                      - generic [ref=f12e523]: Possible
+                  - img:
+                    - group "Edge from decision-9 to requirement-3" [ref=f12e525] [cursor=pointer]:
+                      - generic [ref=f12e528]: Possible
+                  - img:
+                    - group "Edge from decision-9 to requirement-4" [ref=f12e530] [cursor=pointer]:
+                      - generic [ref=f12e533]: Possible
+                  - img:
+                    - group "Edge from decision-10 to requirement-10" [ref=f12e535] [cursor=pointer]:
+                      - generic [ref=f12e538]: Possible
+                  - img:
+                    - group "Edge from decision-10 to requirement-3" [ref=f12e540] [cursor=pointer]:
+                      - generic [ref=f12e543]: Possible
+                  - img:
+                    - group "Edge from decision-10 to requirement-4" [ref=f12e545] [cursor=pointer]:
+                      - generic [ref=f12e548]: Possible
+                  - img:
+                    - group "Edge from decision-11 to requirement-11" [ref=f12e550] [cursor=pointer]:
+                      - generic [ref=f12e553]: Possible
+                - generic:
+                  - group [ref=f12e555]:
+                    - 'generic "requirement: Objective: Clothing shop website. Confirmed." [ref=f12e556]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e557]: requirement
+                      - strong [ref=f12e558]: "Objective: Clothing shop website"
+                      - generic [ref=f12e559]: Confirmed
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e560]:
+                    - 'generic "requirement: Feature: Online purchasing. Confirmed." [ref=f12e561]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e562]: requirement
+                      - strong [ref=f12e563]: "Feature: Online purchasing"
+                      - generic [ref=f12e564]: Confirmed
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e565]:
+                    - 'generic "requirement: Constraint: Clarify modern. Needs review." [ref=f12e566]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e567]: requirement
+                      - strong [ref=f12e568]: "Constraint: Clarify modern"
+                      - generic [ref=f12e569]: Needs review
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e570]:
+                    - 'generic "decision: Resolve constraint: Clarify modern. Needs review." [ref=f12e571]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e572]: decision
+                      - strong [ref=f12e573]: "Resolve constraint: Clarify modern"
+                      - generic [ref=f12e574]: Needs review
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e575]:
+                    - 'generic "requirement: Constraint: Clarify quickly. Needs review." [ref=f12e576]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e577]: requirement
+                      - strong [ref=f12e578]: "Constraint: Clarify quickly"
+                      - generic [ref=f12e579]: Needs review
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e580]:
+                    - 'generic "decision: Resolve constraint: Clarify quickly. Needs review." [ref=f12e581]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e582]: decision
+                      - strong [ref=f12e583]: "Resolve constraint: Clarify quickly"
+                      - generic [ref=f12e584]: Needs review
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e585]:
+                    - 'generic "requirement: Budget: Clarify affordable. Needs review." [ref=f12e586]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e587]: requirement
+                      - strong [ref=f12e588]: "Budget: Clarify affordable"
+                      - generic [ref=f12e589]: Needs review
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e590]:
+                    - 'generic "decision: Resolve budget: Clarify affordable. Needs review." [ref=f12e591]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e592]: decision
+                      - strong [ref=f12e593]: "Resolve budget: Clarify affordable"
+                      - generic [ref=f12e594]: Needs review
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e595]:
+                    - 'generic "requirement: Deliverable: To be confirmed. Missing." [ref=f12e596]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e597]: requirement
+                      - strong [ref=f12e598]: "Deliverable: To be confirmed"
+                      - generic [ref=f12e599]: Missing
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e600]:
+                    - 'generic "decision: Resolve deliverable: To be confirmed. Missing." [ref=f12e601]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e602]: decision
+                      - strong [ref=f12e603]: "Resolve deliverable: To be confirmed"
+                      - generic [ref=f12e604]: Missing
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e605]:
+                    - 'generic "requirement: Feature: To be confirmed. Missing." [ref=f12e606]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e607]: requirement
+                      - strong [ref=f12e608]: "Feature: To be confirmed"
+                      - generic [ref=f12e609]: Missing
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e610]:
+                    - 'generic "decision: Resolve feature: To be confirmed. Missing." [ref=f12e611]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e612]: decision
+                      - strong [ref=f12e613]: "Resolve feature: To be confirmed"
+                      - generic [ref=f12e614]: Missing
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e615]:
+                    - 'generic "requirement: Budget: To be confirmed. Missing." [ref=f12e616]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e617]: requirement
+                      - strong [ref=f12e618]: "Budget: To be confirmed"
+                      - generic [ref=f12e619]: Missing
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e620]:
+                    - 'generic "decision: Resolve budget: To be confirmed. Missing." [ref=f12e621]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e622]: decision
+                      - strong [ref=f12e623]: "Resolve budget: To be confirmed"
+                      - generic [ref=f12e624]: Missing
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e625]:
+                    - 'generic "requirement: Deadline: To be confirmed. Missing." [ref=f12e626]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e627]: requirement
+                      - strong [ref=f12e628]: "Deadline: To be confirmed"
+                      - generic [ref=f12e629]: Missing
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e630]:
+                    - 'generic "decision: Resolve deadline: To be confirmed. Missing." [ref=f12e631]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e632]: decision
+                      - strong [ref=f12e633]: "Resolve deadline: To be confirmed"
+                      - generic [ref=f12e634]: Missing
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e635]:
+                    - 'generic "requirement: Responsibility: To be confirmed. Missing." [ref=f12e636]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e637]: requirement
+                      - strong [ref=f12e638]: "Responsibility: To be confirmed"
+                      - generic [ref=f12e639]: Missing
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e640]:
+                    - 'generic "decision: Resolve responsibility: To be confirmed. Missing." [ref=f12e641]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e642]: decision
+                      - strong [ref=f12e643]: "Resolve responsibility: To be confirmed"
+                      - generic [ref=f12e644]: Missing
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e645]:
+                    - 'generic "requirement: Constraint: To be confirmed. Missing." [ref=f12e646]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e647]: requirement
+                      - strong [ref=f12e648]: "Constraint: To be confirmed"
+                      - generic [ref=f12e649]: Missing
+                      - generic "Dependency leaves node"
+                  - group [ref=f12e650]:
+                    - 'generic "decision: Resolve constraint: To be confirmed. Missing." [ref=f12e651]':
+                      - generic "Dependency enters node"
+                      - generic [ref=f12e652]: decision
+                      - strong [ref=f12e653]: "Resolve constraint: To be confirmed"
+                      - generic [ref=f12e654]: Missing
+                      - generic "Dependency leaves node"
+            - generic "Control Panel" [ref=f12e655]:
+              - button "Zoom In" [ref=f12e656] [cursor=pointer]
+              - button "Zoom Out" [ref=f12e659] [cursor=pointer]
+              - button "Fit View" [ref=f12e662] [cursor=pointer]
+            - img "Mini Map" [ref=f12e666]
+            - link "React Flow attribution" [ref=f12e688] [cursor=pointer]:
+              - /url: https://reactflow.dev/attribution
+              - text: React Flow
+          - generic [ref=f12e690]:
+            - generic [ref=f12e691]:
+              - generic [ref=f12e692]:
+                - generic [ref=f12e693]:
+                  - generic [ref=f12e694]: SELECTED NODE
+                  - 'heading "Resolve constraint: Clarify modern" [level=3] [ref=f12e695]'
+                - generic [ref=f12e696]: Moderate impact
+              - paragraph [ref=f12e697]:
+                - text: "Status:"
+                - strong [ref=f12e698]: Needs review
+                - text: · Subjective or unspecified wording.
+              - paragraph [ref=f12e699]: "Downstream impact: 1 requirement"
+              - button "Add client clarification" [ref=f12e700] [cursor=pointer]
+              - heading "Affected requirements" [level=4] [ref=f12e701]
+              - list [ref=f12e702]:
+                - listitem [ref=f12e703]:
+                  - text: "Constraint: Clarify modern"
+                  - generic [ref=f12e704]: (Needs review)
+              - generic [ref=f12e705]:
+                - generic [ref=f12e706]:
+                  - strong [ref=f12e707]: BFS downstream
+                  - paragraph [ref=f12e708]: "Resolve constraint: Clarify modern → Constraint: Clarify modern"
+                - generic [ref=f12e709]:
+                  - strong [ref=f12e710]: DFS dependency chain
+                  - paragraph [ref=f12e711]: "Resolve constraint: Clarify modern → Constraint: Clarify modern"
+            - generic [ref=f12e712]:
+              - heading "Decision resolution order" [level=3] [ref=f12e713]
+              - list [ref=f12e714]:
+                - listitem [ref=f12e715]: "Resolve responsibility: To be confirmed"
+                - listitem [ref=f12e716]: "Resolve constraint: To be confirmed"
+                - listitem [ref=f12e717]: "Resolve constraint: Clarify modern"
+                - listitem [ref=f12e718]: "Resolve constraint: Clarify quickly"
+                - listitem [ref=f12e719]: "Resolve budget: Clarify affordable"
+                - listitem [ref=f12e720]: "Resolve deliverable: To be confirmed"
+                - listitem [ref=f12e721]: "Resolve feature: To be confirmed"
+                - listitem [ref=f12e722]: "Resolve budget: To be confirmed"
+                - listitem [ref=f12e723]: "Resolve deadline: To be confirmed"
+                - listitem [ref=f12e724]: "Objective: Clothing shop website"
+                - listitem [ref=f12e725]: "Responsibility: To be confirmed"
+                - listitem [ref=f12e726]: "Constraint: To be confirmed"
+                - listitem [ref=f12e727]: "Feature: Online purchasing"
+                - listitem [ref=f12e728]: "Constraint: Clarify modern"
+                - listitem [ref=f12e729]: "Constraint: Clarify quickly"
+                - listitem [ref=f12e730]: "Budget: Clarify affordable"
+                - listitem [ref=f12e731]: "Deliverable: To be confirmed"
+                - listitem [ref=f12e732]: "Feature: To be confirmed"
+                - listitem [ref=f12e733]: "Budget: To be confirmed"
+                - listitem [ref=f12e734]: "Deadline: To be confirmed"
+        - generic [ref=f12e99]:
+          - button "Previous" [ref=f12e100] [cursor=pointer]
+          - button "Next step" [ref=f12e101] [cursor=pointer]
+  - generic:
+    - link "Skip to main content" [ref=f12e418] [cursor=pointer]:
+      - /url: "#phase-ten-main-content"
+    - status

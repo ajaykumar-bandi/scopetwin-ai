@@ -256,7 +256,12 @@ const errorHandler: ErrorRequestHandler = (error, _request, response, _next) => 
 };
 
 app.use(errorHandler);
+if (!process.env.VERCEL) {
+  app.listen(port, () => {
+    console.log(
+      `ScopeTwin API server listening on http://localhost:${port}`
+    );
+  });
+}
 
-app.listen(port, () => {
-  console.log(`ScopeTwin API server listening on http://localhost:${port}`);
-});
+export default app;

@@ -1,3 +1,18 @@
-import type { RequestHandler } from 'express';
-export function createScopeTwinAuth(options?: {directory?: string; secure?: boolean; origins?: string[]}): {middleware: RequestHandler; close(): void};
-export const scopeTwinAuth: ReturnType<typeof createScopeTwinAuth>;
+import type { RequestHandler } from "express";
+
+export interface AuthOptions {
+  databaseUrl?: string;
+  secure?: boolean;
+  origins?: string[];
+}
+
+export interface AuthService {
+  middleware: RequestHandler;
+  close(): void;
+}
+
+export function createScopeTwinAuth(
+  options?: AuthOptions
+): AuthService;
+
+export const scopeTwinAuth: AuthService;
